@@ -1,0 +1,161 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: go-usage\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# metadata.json
+msgid "OpenCode Go Indicator"
+msgstr "OpenCode Go 指示器"
+
+msgid "Display OpenCode Go subscription usage with a circular indicator in the top panel."
+msgstr "在顶栏显示 OpenCode Go 订阅使用量的圆形指示器。"
+
+# prefs.js — group titles
+msgid "OpenCode Go"
+msgstr "OpenCode Go"
+
+msgid "Outer Ring (Rolling Usage)"
+msgstr "外环（滚动使用量）"
+
+msgid "Inner Circle (Weekly Usage)"
+msgstr "内圆（周使用量）"
+
+msgid "Clock Hand (Time to Reset)"
+msgstr "指针（距重置时间）"
+
+msgid "Position"
+msgstr "位置"
+
+msgid "Data"
+msgstr "数据"
+
+# prefs.js — credentials
+msgid "Usage URL"
+msgstr "用量页面 URL"
+
+msgid "Cookie (auth)"
+msgstr "Cookie（auth）"
+
+# prefs.js — ring settings
+msgid "Ring Color"
+msgstr "环形颜色"
+
+msgid "Ring Thickness"
+msgstr "环形粗细"
+
+msgid "Ring Gap"
+msgstr "环形间距"
+
+# prefs.js — circle settings
+msgid "Circle Color"
+msgstr "圆形颜色"
+
+msgid "Circle Radius"
+msgstr "圆形半径"
+
+# prefs.js — hand settings
+msgid "Hand Color"
+msgstr "指针颜色"
+
+msgid "Hand Length"
+msgstr "指针长度"
+
+msgid "Hand Thickness"
+msgstr "指针粗细"
+
+msgid "Hand Outline Color"
+msgstr "指针描边颜色"
+
+msgid "Hand Outline Width"
+msgstr "指针描边宽度"
+
+# prefs.js — position settings
+msgid "Panel Position"
+msgstr "面板位置"
+
+msgid "Left"
+msgstr "左侧"
+
+msgid "Center"
+msgstr "居中"
+
+msgid "Right"
+msgstr "右侧"
+
+msgid "Position Index"
+msgstr "排列序号"
+
+# prefs.js — data settings
+msgid "Update Interval (seconds)"
+msgstr "更新间隔（秒）"
+
+# prefs.js — reset
+msgid "Reset to Defaults"
+msgstr "恢复默认设置"
+
+# extension.js — popup menu
+msgid "Refresh Now"
+msgstr "立即刷新"
+
+msgid "Not fetched yet"
+msgstr "尚未获取"
+
+msgid "Fetch failed — check cookie"
+msgstr "获取失败——请检查 Cookie"
+
+msgid "Last fetch: OK"
+msgstr "上次获取：成功"
+
+msgid "Rolling: —"
+msgstr "滚动使用量：—"
+
+msgid "Weekly: —"
+msgstr "周使用量：—"
+
+msgid "Monthly: —"
+msgstr "月使用量：—"
+
+msgid "Rolling resets: —"
+msgstr "滚动重置：—"
+
+msgid "Weekly resets: —"
+msgstr "周重置：—"
+
+msgid "Monthly resets: —"
+msgstr "月重置：—"
+
+# extension.js — popup menu (format strings)
+msgid "Rolling: %d%%"
+msgstr "滚动使用量：%d%%"
+
+msgid "Weekly: %d%%"
+msgstr "周使用量：%d%%"
+
+msgid "Monthly: %d%%"
+msgstr "月使用量：%d%%"
+
+msgid "%s resets in %dd %dh"
+msgstr "%s %d 天 %d 小时后重置"
+
+msgid "%s resets in %dh %dm"
+msgstr "%s %d 小时 %d 分钟后重置"
+
+msgid "%s resets in %dm"
+msgstr "%s %d 分钟后重置"
+
+msgid "%s resetting…"
+msgstr "%s 正在重置…"
+
+msgid "Rolling"
+msgstr "滚动使用量"
+
+msgid "Weekly"
+msgstr "周使用量"
+
+msgid "Monthly"
+msgstr "月使用量"

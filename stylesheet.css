@@ -1,0 +1,8 @@
+.go-usage-indicator {
+    padding: 0 6px;
+}
+
+.go-usage-indicator > St.DrawingArea {
+    x-align: center;
+    y-align: center;
+}

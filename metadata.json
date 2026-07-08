@@ -1,0 +1,12 @@
+{
+  "name": "OpenCode Go Indicator",
+  "description": "Display OpenCode Go subscription usage with a circular indicator in the top panel.",
+  "gettext-domain": "gnome-shell-extensions",
+  "settings-schema": "org.gnome.shell.extensions.go-usage",
+  "uuid": "go-usage@lanesun.anlbrain.com",
+  "shell-version": ["47", "48", "49", "50"],
+  "url": "https://github.com/LaneSun/go-usage",
+  "donations": {
+    "kofi": "lanesun45182"
+  }
+}
