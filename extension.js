@@ -247,7 +247,7 @@ class GoIndicator extends PanelMenu.Button {
 
     _ensureTimeout() {
         if (this._timeoutId !== null)
-            GLib.source.remove(this._timeoutId);
+            GLib.source_remove(this._timeoutId);
         this._timeoutId = GLib.timeout_add_seconds(
             GLib.PRIORITY_DEFAULT,
             1,
@@ -310,7 +310,7 @@ class GoIndicator extends PanelMenu.Button {
 
     destroy() {
         if (this._timeoutId !== null) {
-            GLib.source.remove(this._timeoutId);
+            GLib.source_remove(this._timeoutId);
             this._timeoutId = null;
         }
         this._settings.disconnectObject(this);
@@ -373,7 +373,7 @@ export default class GoUsageExtension extends Extension {
             if (!ok && maxRetries > 0) {
                 const delay = Math.pow(2, 3 - maxRetries);
                 if (this._retryTimerId !== null)
-                    GLib.source.remove(this._retryTimerId);
+                    GLib.source_remove(this._retryTimerId);
                 this._retryTimerId = GLib.timeout_add_seconds(
                     GLib.PRIORITY_DEFAULT,
                     delay,
@@ -499,7 +499,7 @@ export default class GoUsageExtension extends Extension {
 
     disable() {
         if (this._retryTimerId !== null) {
-            GLib.source.remove(this._retryTimerId);
+            GLib.source_remove(this._retryTimerId);
             this._retryTimerId = null;
         }
         if (this._settings) {
